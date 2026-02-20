@@ -1,0 +1,80 @@
+
+  body {
+    background-image: url("image/Cute_Wallpaper_bf7dc09449.png");
+    background-repeat: no-repeat;   /* no repeat */
+    background-size: cover;         /* fill screen */
+    
+    
+}
+
+
+.square1{
+  position: absolute;
+  top: 60px;
+  left: 450px;
+  height: 500px;
+  width: 500px;
+  border-radius:25px;
+  background-color: rgb(253, 189, 255);
+  opacity: 0.7;
+
+ }
+
+
+
+.square2{
+  position: absolute;
+  top:350px;
+  left:500px;
+  width:150px;
+  height:150px;
+  box-shadow: 8px 8px 10px rgb(68, 66, 66);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+
+
+.square2 img{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+
+/* when mouse on it */
+.square2:hover {
+    transform: scale(1.2);  /* bigger */
+}
+
+.square3{
+  position: absolute;
+  top:350px;
+  left:750px;
+  width:150px;
+  height:150px;
+   box-shadow: 8px 8px 10px rgb(68, 66, 66);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.square3 img{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+
+.square3:hover {
+    transform: scale(1.2);  /* bigger */
+}
+
+
+.flower-gif{
+  background-image: url(image/flowers-happy.gif);
+  position: absolute;
+  top:100px;
+  left: 600px;
+  right: 80px;
+  width:195px;
+  height:195px;
+  display:block;
+}
